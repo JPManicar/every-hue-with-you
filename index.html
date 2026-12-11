@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17151d">
+  <title>Every Hue, As Long As It's You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Every Hue home">EH<span>.</span></a>
+      <p class="header-note">A collection of colors &amp; feelings</p>
+      <button class="soundless-label" type="button" aria-label="Decorative rainbow mark">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">Every Hue,<br><em>As Long As It's You.</em></h1>
+      <!-- <p class="intro-copy">Seven colors. Seven little pieces of you.</p> -->
+    </section>
+
+    <section class="carousel-section" aria-label="Poem carousel">
+      <div class="carousel-topline">
+        <span id="counter" class="counter">01 <span>/</span> 07</span>
+        <span class="swipe-hint">CHOOSE A COLOR <span aria-hidden="true">↘</span></span>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <button class="nav-button previous" id="previous" type="button" aria-label="Previous poem">←</button>
+
+        <article class="poem-card" id="poem-card" aria-live="polite">
+           <!-- <div class="card-glow"></div> -->
+           <div class="card-content">
+            <p class="card-kicker" id="card-kicker">Hi, </p>
+            <div class="color-name-row">
+                <h2 id="color-name">Red</h2>
+                <span class="color-dot" id="color-dot"></span>
+            </div>
+            <p class="theme" id="theme"></p>
+            <div class="poem-divider"></div>
+            <p class="poem-text" id="poem-text"></p>
+            <p class="card-signoff" id="card-signoff">— A shade of you</p>
+          </div>
+          <span class="card-index" id="card-index">01</span>
+        </article>
+
+        <button class="nav-button next" id="next" type="button" aria-label="Next poem">→</button>
+      </div>
+
+      <nav class="carousel-controls" aria-label="Choose a color">
+        <div class="dots" id="dots"></div>
+        <button class="autoplay-toggle" id="autoplay" type="button" aria-pressed="false">
+          <span class="play-icon">▶</span> <span id="autoplay-label">Auto play</span>
+        </button>
+      </nav>
+    </section>
+
+    <footer class="site-footer">
+      <span>MADE OF EVERY SHADE</span>
+      <span class="footer-heart">WITH LOVE <span aria-hidden="true">♡</span></span>
+      <span>© YOUR LITTLE CORNER</span>
+    </footer>
+  </main>
+</body>
+</html>
