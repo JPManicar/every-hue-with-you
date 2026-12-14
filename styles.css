@@ -3,8 +3,8 @@
 :root {
   --ink: #f7f2ee;
   --muted: #aaa2a8;
-  --page: #17151d;
-  --accent: #ed7777;
+  --page: #1d1d1d;
+  --accent: #ade7eb;
   --card: #9f303c;
   --card-deep: #681d32;
   --card-text: #fff8f2;
@@ -50,7 +50,7 @@ button { font: inherit; }
   font-weight: 700;
   letter-spacing: -2px;
 }
-.wordmark span { color: #e88a92; }
+.wordmark span { color: #ade7eb; }
 
 .header-note, .eyebrow, .counter, .swipe-hint, .card-kicker,
 .site-footer, .autoplay-toggle {
@@ -76,10 +76,11 @@ button { font: inherit; }
 .eyebrow { color: #c6a6a9; margin: 0 0 14px; }
 h1 {
   margin: 0;
-  font: 500 clamp(38px, 6vw, 66px)/1.08 "Playfair Display", serif;
+  font: 500 clamp(38px, 6vw, 66px)/1.08  "Varela Round", sans-serif;
   letter-spacing: -.045em;
+  font-weight: 200;
 }
-h1 em { color: #e9a5a9; font-weight: 500; }
+h1 em { color: #a5e1e9; font-weight: 500; }
 .intro-copy { color: var(--muted); font-size: 13px; margin: 17px 0 0; }
 
 .carousel-section { width: min(760px, 100%); margin: 0 auto; }
@@ -87,7 +88,7 @@ h1 em { color: #e9a5a9; font-weight: 500; }
 .counter { color: var(--ink); font-variant-numeric: tabular-nums; }
 .counter span { color: #716a74; padding: 0 5px; }
 .swipe-hint { color: #827985; font-size: 9px; }
-.swipe-hint span { color: #d8a0a5; margin-left: 5px; }
+.swipe-hint span { color: #ade7eb; margin-left: 5px; }
 
 .carousel { position: relative; display: flex; align-items: center; justify-content: center; }
 .poem-card {
@@ -118,7 +119,7 @@ h1 em { color: #e9a5a9; font-weight: 500; }
 .card-content { position: relative; padding: 38px 48px 34px; }
 .card-kicker { margin: 0 0 24px; opacity: .72; font-size: 9px; }
 .color-name-row { display: flex; align-items: center; gap: 14px; }
-.color-name-row h2 { margin: 0; font: 500 clamp(40px, 6vw, 54px)/1 "Playfair Display", serif; letter-spacing: -.04em; }
+.color-name-row h2 { margin: 0; font: 500 clamp(40px, 6vw, 54px)/1  "Varela Round", sans-serif; letter-spacing: -.04em; }
 .color-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--card-text); box-shadow: 0 0 0 5px rgba(255,255,255,.14); }
 .theme { margin: 9px 0 0; font-size: 13px; letter-spacing: .04em; opacity: .82; }
 .poem-divider { width: 34px; height: 1px; background: rgba(255,255,255,.55); margin: 28px 0 24px; }
@@ -126,10 +127,10 @@ h1 em { color: #e9a5a9; font-weight: 500; }
   min-height: 112px;
   max-width: 350px;
   white-space: pre-line;
-  font: 500 17px/1.85 "Playfair Display", serif;
+  font: 500 17px/1.85  "Varela Round", sans-serif;
 }
 .card-signoff { margin: 22px 0 0; font-size: 11px; opacity: .72; font-style: italic; }
-.card-index { position: absolute; right: 25px; bottom: 18px; font: 500 12px "Playfair Display", serif; opacity: .55; }
+.card-index { position: absolute; right: 25px; bottom: 18px; font: 500 12px "Varela Round", sans-serif; opacity: .55; }
 
 .nav-button {
   position: absolute; z-index: 2;
@@ -152,7 +153,7 @@ h1 em { color: #e9a5a9; font-weight: 500; }
   padding: 0; background: #625a66; cursor: pointer;
   transition: width .25s ease, background .25s ease;
 }
-.dot-button[aria-current="true"] { width: 23px; background: #e9a5a9; }
+.dot-button[aria-current="true"] { width: 23px;}
 .autoplay-toggle { display: flex; align-items: center; gap: 8px; color: #a9a0aa; background: none; border: 0; cursor: pointer; font-size: 9px; }
 .play-icon { font-size: 8px; color: #e9a5a9; }
 

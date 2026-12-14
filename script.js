@@ -10,7 +10,7 @@ const poems = [
   },
   {
     color: "Yellow", theme: "Happiness", background: "#b99437", deep: "#6d5429",
-    poem: "Your poem will live here.\n\nLet this card hold the feeling\nyou want yellow to carry."
+    poem: "As cliche as it may be, You are my sunshine\nThe bright, warm light that gives me comfort and joy in this boring life of mine\nThrough the dull, repetitive days that never seem to end,\nIt's your warm hugs and bright smile that make it all worth it to keep going again."
   },
   {
     color: "Green", theme: "Growth", background: "#54836a", deep: "#294d48",
@@ -18,18 +18,18 @@ const poems = [
   },
   {
     color: "Blue", theme: "Longing", background: "#477ca1", deep: "#263e65",
-    poem: "Your poem will live here.\n\nGive this shade your own words\nabout distance or longing."
+    poem: "There will be days when we’re not with each other\nShower me with hugs and kisses until we fall asleep together\nI just wish we can roll on the bed and cuddle all day\nI always get the blues when we’re away\n\nThere will be days when we’ll fail each other\nA misunderstanding or actions that disappoint the lover\nBut when the blues come, I hope our love never breaks\nInstead take my hand, We could learn from our mistakes"
   },
   {
     color: "Indigo", theme: "Mystery", background: "#5b568f", deep: "#302b59",
-    poem: "Your poem will live here.\n\nA little mystery belongs here —\nwritten in your own voice."
+    poem: "It’s always fun to be with you\nI’ll always be Indigo with you\nLet’s wander to different places and make memories \nLet’s go together and face the future that is full of mysteries\n\nI don’t know where life will take us \nWhat adventure, trials, or treasures await us \nNo matter the uncertainty, I would like to experience them with you \nThat is why I’m always Indigo with you "
   },
   {
     color: "Violet", theme: "Devotion", background: "#93618f", deep: "#50365f",
     poem: "Your poem will live here.\n\nPerhaps this is where the collection\nfinds its quiet ending."
   }
 ];
-
+const pageTitle = document.querySelector("#page-title em");
 const card = document.querySelector("#poem-card");
 const colorName = document.querySelector("#color-name");
 const theme = document.querySelector("#theme");
@@ -41,7 +41,7 @@ const colorDot = document.querySelector("#color-dot");
 const dotsContainer = document.querySelector("#dots");
 const autoplayButton = document.querySelector("#autoplay");
 const autoplayLabel = document.querySelector("#autoplay-label");
-
+const signoff = document.querySelector("#card-signoff");
 let currentIndex = 0;
 let autoplayTimer = null;
 
@@ -53,6 +53,7 @@ function buildDots() {
     dot.type = "button";
     dot.setAttribute("aria-label", `Show ${poem.color} poem`);
     dot.addEventListener("click", () => showPoem(index));
+    
     dotsContainer.appendChild(dot);
   });
 }
@@ -71,13 +72,25 @@ function showPoem(index) {
     cardIndex.textContent = String(currentIndex + 1).padStart(2, "0");
     card.style.setProperty("--card", poem.background);
     card.style.setProperty("--card-deep", poem.deep);
-    colorDot.style.background = poem.background;
+    colorDot.style.color = poem.deep;
+    signoff.textContent = "— the Shade of " + poem.theme;
+   // dotButton.style.background = poem.deep;
     [...dotsContainer.children].forEach((dot, dotIndex) => {
       dot.setAttribute("aria-current", dotIndex === currentIndex ? "true" : "false");
+      if(dot.getAttribute("aria-current") === "true"){
+        dot.style.background = poem.background;
+        pageTitle.style.color = poem.background;
+      }else{
+        dot.style.background = "#625a66";
+      }
+
     });
+    
+    
     card.classList.remove("changing");
   }, 160);
 }
+
 
 function stopAutoplay() {
   window.clearInterval(autoplayTimer);
