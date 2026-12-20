@@ -2,7 +2,7 @@
 const poems = [
   {
     color: "Red", theme: "Passion", background: "#a63a49", deep: "#681e36",
-    poem: "Your poem will live here.\n\nReplace this little placeholder\nwith the words you wrote."
+    poem: "We are once again, at this time of the year\nWhen people are out and about buying presents\nOh if only you knew, that you’re the only present I want, my dear\nIf only we can both spend the Christmas in each other’s presence\n\nI can’t wait for the day when we’ll be spending Christmas together\nJust you and me beneath a roof we call our own,\nI can’t take another Christmas that we don't spend with each other\nWhile they may have a thousand wish, all I wish for is you alone"
   },
   {
     color: "Orange", theme: "Warmth", background: "#c8753f", deep: "#783c32",
