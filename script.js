@@ -6,7 +6,7 @@ const poems = [
   },
   {
     color: "Orange", theme: "Warmth", background: "#c8753f", deep: "#783c32",
-    poem: "Your poem will live here.\n\nA little warmth, a little light —\nyour own words go here."
+    poem: "Your warmth always keeps me calm,\nLike a setting sun, it feels gentle, warm, and has a certain charm\nWhen I’m on my way home and see the fading orange hues of a setting sky\nI am reminded of the beautiful things we let pass by\n\nMy art and poems are not the best, nor write the perfect words to say,\nBut you're my number one reader and fan, every day.\nEvery \"Goodnight\", \"Sweet Dreams\", and \"I Love You\" we ever share,  \nThey are reminders that tell me you care."
   },
   {
     color: "Yellow", theme: "Happiness", background: "#b99437", deep: "#6d5429",
@@ -14,7 +14,7 @@ const poems = [
   },
   {
     color: "Green", theme: "Growth", background: "#54836a", deep: "#294d48",
-    poem: "Your poem will live here.\n\nAdd your poem about growing,\nchanging, and becoming."
+    poem: "All I wanna do, is see you turn into a Giant Woman\nI am not kidding, I will support you grow into whatever you can\nTo watch you bloom into the person you want to be\nLike a green, lush tree that grows into something so beautifully\n\nCause all I wanna do, is see you turn into a Giant Woman\nTo watch you reach for dreams beyond what you once thought you can.\nI’ve always told you that I’ll be here to cheer you on\nI will be beside you, support you with no question"
   },
   {
     color: "Blue", theme: "Longing", background: "#477ca1", deep: "#263e65",
@@ -26,7 +26,7 @@ const poems = [
   },
   {
     color: "Violet", theme: "Devotion", background: "#93618f", deep: "#50365f",
-    poem: "Your poem will live here.\n\nPerhaps this is where the collection\nfinds its quiet ending."
+    poem: "Sometimes it worries me at moments when you put me on a pedestal\nWhen you tell me I'm a wonderful partner, someone so special.\nFor it worries me, I cannot always be the person that you see,\nFor I, too, have my imperfections, and flaws that make me me.\n\nBut find comfort that I will always be yours\nThrough every obstacle that may find its way to our doors\nI am your idiot, your par, you may call me beh, your darling,your servant(of evil?), your lover\nI will support you, protect you, and love you forever."
   }
 ];
 const pageTitle = document.querySelector("#page-title em");
