@@ -6,7 +6,7 @@ const poems = [
   },
   {
     color: "Orange", theme: "Warmth", background: "#c8753f", deep: "#783c32",
-    poem: "Your warmth always keeps me feel safe and calm,\nLike a setting sun, it feels gentle, warm, and has a certain charm\nWhen I’m on my way home and see the fading orange hues of a setting sky\nI am reminded of the beautiful things we let pass by\n\nMy art and poems are not the best, nor write the perfect words to say,\nBut you're my number one reader and fan, every day.\nIt's those small things you do that I appreciate\nWhen you listen to the stories and ideas of mine that are not so great\nEvery \"Goodnight\", \"Sweet Dreams\", and \"I Love You\" we ever share,  \nThey are reminders that tell me you care."
+    poem: "Your warmth always keeps me feel safe and calm,\nLike a setting sun, it feels gentle, warm, and has a certain charm\nWhen I’m on my way home and see the fading orange hues of a setting sky\nI am reminded of the beautiful things we let pass by\n\nIt's those small things you do that I appreciate\nWhen you listen to the stories and ideas of mine that are not so great\nEvery \"Goodnight\", \"Sweet Dreams\", and \"I Love You\" we ever share,\nThey are reminders that tell me you care."
   },
   {
     color: "Yellow", theme: "Happiness", background: "#b99437", deep: "#6d5429",
