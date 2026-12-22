@@ -6,7 +6,7 @@ const poems = [
   },
   {
     color: "Orange", theme: "Warmth", background: "#c8753f", deep: "#783c32",
-    poem: "Your warmth always keeps me calm,\nLike a setting sun, it feels gentle, warm, and has a certain charm\nWhen I’m on my way home and see the fading orange hues of a setting sky\nI am reminded of the beautiful things we let pass by\n\nMy art and poems are not the best, nor write the perfect words to say,\nBut you're my number one reader and fan, every day.\nEvery \"Goodnight\", \"Sweet Dreams\", and \"I Love You\" we ever share,  \nThey are reminders that tell me you care."
+    poem: "Your warmth always keeps me feel safe and calm,\nLike a setting sun, it feels gentle, warm, and has a certain charm\nWhen I’m on my way home and see the fading orange hues of a setting sky\nI am reminded of the beautiful things we let pass by\n\nMy art and poems are not the best, nor write the perfect words to say,\nBut you're my number one reader and fan, every day.\nIt's those small things you do that I appreciate\nWhen you listen to the stories and ideas of mine that are not so great\nEvery \"Goodnight\", \"Sweet Dreams\", and \"I Love You\" we ever share,  \nThey are reminders that tell me you care."
   },
   {
     color: "Yellow", theme: "Happiness", background: "#b99437", deep: "#6d5429",
@@ -18,7 +18,7 @@ const poems = [
   },
   {
     color: "Blue", theme: "Longing", background: "#477ca1", deep: "#263e65",
-    poem: "There will be days when we’re not with each other\nShower me with hugs and kisses until we fall asleep together\nI just wish we can roll on the bed and cuddle all day\nI always get the blues when we’re away\n\nThere will be days when we’ll fail each other\nA misunderstanding or actions that disappoint the lover\nBut when the blues come, I hope our love never breaks\nInstead take my hand, We could learn from our mistakes"
+    poem: "I only long for one thing on the days when we’re not with each other\nFor you to shower me with hugs and kisses until we fall asleep together\nI wish we can roll on the bed and cuddle all day\nI always get the blues when we’re away\n\nThere will be days when we’ll fail each other\nA misunderstanding or actions that disappoint the lover\nBut when the blues come, I hope our love never breaks\nInstead take my hand, We could learn from our mistakes"
   },
   {
     color: "Indigo", theme: "Mystery", background: "#5b568f", deep: "#302b59",
@@ -26,7 +26,7 @@ const poems = [
   },
   {
     color: "Violet", theme: "Devotion", background: "#93618f", deep: "#50365f",
-    poem: "Sometimes it worries me at moments when you put me on a pedestal\nWhen you tell me I'm a wonderful partner, someone so special.\nFor it worries me, I cannot always be the person that you see,\nFor I, too, have my imperfections, and flaws that make me me.\n\nBut find comfort that I will always be yours\nThrough every obstacle that may find its way to our doors\nI am your idiot, your par, you may call me beh, your darling,your servant(of evil?), your lover\nI will support you, protect you, and love you forever."
+    poem: "Sometimes it worries me at moments when you put me on a pedestal\nWhen you tell me I'm a wonderful partner, someone so special.\nFor it worries me, I cannot always be the person that you see,\nFor I, too, have my imperfections, and flaws that make me,well...me.\n\nBut find comfort that I will always be yours\nThrough every obstacle that may find its way to our doors\nI am your idiot, your par, your turtle, your darling, your servant(of evil?), your lover\nI will support you, protect you, and love you forever.\n\nI will continue to create art and write poems for you\nI will let you feel my love through these creations, too\nMy art and poems are not the best, and I don’t always have the perfect words to say,\nBut I hope you’ll still treasure these words and art everyday"
   }
 ];
 const pageTitle = document.querySelector("#page-title em");
